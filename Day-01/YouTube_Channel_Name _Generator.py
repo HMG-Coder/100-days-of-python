@@ -1,3 +1,4 @@
+# YouTube Channel Name Generator: 
 print("Welcome to the YouTube Channel Generator.")
 favorite_topic_hobby = input("Enter your favorite Topic or Hobby:\n")
 favorite_adjective_cool_word = input("Enter your favorite adjective or cool word:\n")
