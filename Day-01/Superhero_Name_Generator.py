@@ -1,3 +1,4 @@
+# Superhero Name Generator
 print("Welcome to the Superhero Name Generator program.")
 user_fav_color = input("Enter your Favorite Color:\n")
 user_fav_animal = input("Enter your Favorite Animal:\n") 
