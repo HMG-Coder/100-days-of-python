@@ -1,4 +1,4 @@
-# Shopping Discount Calculator
+# Shopping Discount Calculator:
 
 item_price = 500
 discount = 15 
